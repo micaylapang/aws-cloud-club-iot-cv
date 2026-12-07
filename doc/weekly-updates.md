@@ -22,3 +22,18 @@
 - Begin allocating tasks based on interests/skills
 - Sign up individually for the AWS free plan
 - Complete the AWS Basics course individually before next meeting
+
+
+### 12/06 Meeting Notes
+- Reviewed recycling sorter idea
+- Potentiall features to use include AWS IOT Core, Dynamo DB, AWS Lambda, React, etc.
+- Going forward: upload information onto AWS S3
+- MVP Tech stack can be laptop-based image based sorter (Raspberry Pi potentially)
+- Limitations from original proposal: hard to detect contamination, pretrained models may not detect Rice-specific servery items
+
+### Next Tasks
+- Finish Milestones.md
+- Core features/MVP definition (Cathy)
+- Optional features (Freya)
+- Create clear timeline
+- System design mermaid diagram/flowchart (Michael: flowchart, Bartu: explanation)
